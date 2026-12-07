@@ -1,0 +1,358 @@
+.env
+venv/
+__pycache__/
+do_kube_config
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+node_modules
+
+node_modules/
+.env
+.deployed-commit
+
+# ---------------------------------------------------------
+# Terraform working directories (provider plugins, modules)
+# ---------------------------------------------------------
+**/.terraform/*
+
+# ---------------------------------------------------------
+# State files (can contain secrets in plain text)
+# ---------------------------------------------------------
+*.tfstate
+*.tfstate.*
+
+# ---------------------------------------------------------
+# Crash logs
+# ---------------------------------------------------------
+crash.log
+crash.*.log
+
+# ---------------------------------------------------------
+# Variable files (often contain secrets or environment values)
+# ---------------------------------------------------------
+*.tfvars
+*.tfvars.json
+
+# Keep example variable files so others know what to set
+!example.tfvars
+!*.tfvars.example
+
+# ---------------------------------------------------------
+# Override files (local-only changes)
+# ---------------------------------------------------------
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# ---------------------------------------------------------
+# Saved plan files
+# ---------------------------------------------------------
+*.tfplan
+tfplan
+plan.out
+
+# ---------------------------------------------------------
+# CLI configuration files
+# ---------------------------------------------------------
+.terraformrc
+terraform.rc
+
+# ---------------------------------------------------------
+# Terragrunt cache (only if you use Terragrunt)
+# ---------------------------------------------------------
+.terragrunt-cache/
+
+# ---------------------------------------------------------
+# Secrets and credentials (safety net)
+# ---------------------------------------------------------
+*.pem
+*.key
+.env
+.env.*
+credentials
+*.secret
+
+# ---------------------------------------------------------
+# Editor and OS files
+# ---------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+
+# ---------------------------------------------------------
+# Terraform working directories (provider plugins, modules)
+# ---------------------------------------------------------
+**/.terraform/*
+
+# ---------------------------------------------------------
+# State files (can contain secrets in plain text)
+# ---------------------------------------------------------
+*.tfstate
+*.tfstate.*
+
+# ---------------------------------------------------------
+# Crash logs
+# ---------------------------------------------------------
+crash.log
+crash.*.log
+
+# ---------------------------------------------------------
+# Variable files (often contain secrets or environment values)
+# ---------------------------------------------------------
+*.tfvars
+*.tfvars.json
+
+# Keep example variable files so others know what to set
+!example.tfvars
+!*.tfvars.example
+
+# ---------------------------------------------------------
+# Override files (local-only changes)
+# ---------------------------------------------------------
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# ---------------------------------------------------------
+# Saved plan files
+# ---------------------------------------------------------
+*.tfplan
+tfplan
+plan.out
+
+# ---------------------------------------------------------
+# CLI configuration files
+# ---------------------------------------------------------
+.terraformrc
+terraform.rc
+
+# ---------------------------------------------------------
+# Terragrunt cache (only if you use Terragrunt)
+# ---------------------------------------------------------
+.terragrunt-cache/
+
+# ---------------------------------------------------------
+# Packer: cache, build output, variable files
+# ---------------------------------------------------------
+packer_cache/
+**/packer_cache/
+
+# Variable files (often contain secrets such as cloud credentials)
+*.pkrvars.hcl
+*.auto.pkrvars.hcl
+*.pkrvars.json
+
+# Keep example variable files
+!example.pkrvars.hcl
+!*.pkrvars.hcl.example
+
+# Build output directories and manifests
+output-*/
+packer-manifest.json
+manifest.json
+
+# Built images and disk artifacts
+*.box
+*.ova
+*.ovf
+*.vmdk
+*.vdi
+*.qcow2
+*.iso
+*.img
+*.raw
+
+# Packer crash logs and debug files
+packer-debug.log
+crash.log
+
+# ---------------------------------------------------------
+# Secrets and credentials (safety net)
+# ---------------------------------------------------------
+*.pem
+*.key
+.env
+.env.*
+credentials
+*.secret
+
+# ---------------------------------------------------------
+# Editor and OS files
+# ---------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.terraform.lock.hcl
+
+
+# ----- New One ------
+# ===== Terraform =====
+# Local provider/module cache
+.terraform/
+
+# State (contains secrets in plain text) and backups
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+
+# Variable files (usually hold secrets)
+*.tfvars
+*.tfvars.json
+*.auto.tfvars
+*.auto.tfvars.json
+
+# Saved plans
+*.tfplan
+tfplan
+tfplan.*
+
+# Crash logs and local overrides
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config (may contain credentials)
+.terraformrc
+terraform.rc
+
+# Dependency lock file: normally committed so provider versions stay pinned.
+# Uncomment only if you really don't want it pushed.
+# .terraform.lock.hcl
+
+# ===== Pulumi =====
+# Per-stack config (Pulumi.<stack>.yaml): config values, encryption salt
+Pulumi.*.yaml
+Pulumi.*.yml
+# Keep the project file itself
+!Pulumi.yaml
+!Pulumi.yml
+# Local-backend state, if you ever use one
+.pulumi/
+
+# ===== Secrets and env files =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+id_rsa
+id_ed25519
+kubeconfig
+*.kubeconfig
+
+# ===== Node / build output =====
+node_modules/
+dist/
+build/
+.next/
+*.log
+npm-debug.log*
+
+# ===== OS / editor =====
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+
+#---go based git ignore ------
+# #############################
+# Go Toolchain & Binaries
+# #############################
+# Compiled binaries/executables
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries (e.g., generated by go test -c)
+*.test
+
+# Output files from benchmarks or test coverage profiling
+*.out
+*.prof
+*.test
+c.out
+coverage.txt
+
+# Architecture specific extensions
+*.a
+
+# Go workspace file (used for local multi-module setups)
+go.work
+go.work.sum
+
+# Crash dumps or panic logs
+panic.log
+dump.rdb
+
+# #############################
+# Environment Secrets & Local Data
+# #############################
+# Local configuration files containing credentials/passwords
+.env
+.env.local
+.env.*.local
+*.env
+
+# Custom application configuration copies
+config.yaml
+config.json
+
+# #############################
+# Docker & Containers
+# #############################
+# Local docker-compose state overrides
+docker-compose.override.yml
+.docker/
+
+# #############################
+# IDEs & Code Editors
+# #############################
+# JetBrains / GoLand
+.idea/
+*.iml
+*.iws
+
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+*.code-workspace
+.history/
+
+# Vim / Emacs
+*~
+*.swp
+*.swo
+.#*
+
+# #############################
+# Operating System Files
+# #############################
+# macOS Desktop Services Store
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows Thumbnail Cache
+Thumbs.db
+ehthumbs.db
+Desktop.ini

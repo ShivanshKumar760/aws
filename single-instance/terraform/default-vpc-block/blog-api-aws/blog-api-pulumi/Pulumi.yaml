@@ -1,0 +1,6 @@
+name: blog-api-default-vpc
+description: JWT blog API on one public EC2 instance in the default VPC, code cloned from Git
+runtime:
+  name: nodejs
+  options:
+    typescript: true
